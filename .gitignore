@@ -43,3 +43,40 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# ==== Flutter / Dart ====
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+
+# ==== Platform ephemeral (生成物) ====
+# macOS / Windows / Linux の一時生成物
+macos/Flutter/ephemeral/
+windows/Flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# ==== Android ====
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/release/
+android/app/*.keystore
+android/app/*.jks
+
+# ==== iOS ====
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+# Xcodeの派生データ
+**/DerivedData/
+
+# ==== IDE / OS 雑多 ====
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+*.swp
